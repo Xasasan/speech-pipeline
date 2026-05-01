@@ -1,0 +1,39 @@
+{
+  "audio_path": "jfk.flac",
+  "segments": [
+    {
+      "start": 0.322,
+      "end": 2.27,
+      "text": "And so, my fellow Americans!"
+    },
+    {
+      "start": 3.266,
+      "end": 3.838,
+      "text": "ASK!"
+    },
+    {
+      "start": 3.97,
+      "end": 4.414,
+      "text": "I'm not!"
+    },
+    {
+      "start": 5.378,
+      "end": 7.646,
+      "text": "What your country can do for you."
+    },
+    {
+      "start": 8.162,
+      "end": 10.558,
+      "text": "Ask what you can do for your country."
+    }
+  ],
+  "transcript": "And so, my fellow Americans! ASK! I'm not! What your country can do for you. Ask what you can do for your country.",
+  "summary": {
+    "topic": "ASK!",
+    "summary": "ASK! I'm not! What your country can do for you.",
+    "key_points": [
+      "ASK! I'm not! What your country can do for you. Ask what you can do for your country."
+    ],
+    "action_items": []
+  }
+}

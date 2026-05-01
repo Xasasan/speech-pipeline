@@ -1,0 +1,8 @@
+torch>=2.1
+torchaudio>=2.1
+transformers>=4.38
+silero-vad>=5.1
+soundfile>=0.12
+numpy>=1.24
+sentencepiece>=0.2.0
+pytest>=7.0
